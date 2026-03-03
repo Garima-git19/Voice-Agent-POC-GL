@@ -1,0 +1,25 @@
+# Web framework
+flask
+
+# Twilio telephony
+twilio
+
+# Environment variables
+python-dotenv
+
+# Vertex AI (Gemini on Google Cloud)
+google-cloud-aiplatform
+google-auth
+
+# Google Cloud Text-to-Speech (optional/local speech handler)
+google-cloud-texttospeech
+
+# Guardrails validation
+guardrails-ai
+
+# Audio / speech dependencies (optional)
+numpy
+sounddevice
+soundfile
+pydub
+openai-whisper
